@@ -10,8 +10,7 @@
 <script>
   var B = "https://xykjgutkgulbhebsxkzr.supabase.co/functions/v1/app/";
   fetch(B + "index.html").then(function(r){ return r.text(); }).then(function(h){
-      h = h.replace("/functions/v1/app/", B);
-      document.open(); document.write(h); document.close();
+            document.open(); document.write(h); document.close();
   });
 </script>
 </body>
