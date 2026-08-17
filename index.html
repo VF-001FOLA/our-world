@@ -9,6 +9,7 @@
 <body style="margin:0;background:#070714">
 <script>
   var B = "https://xykjgutkgulbhebsxkzr.supabase.co/functions/v1/app/";
+  if (!localStorage.getItem("ow_seen_all")) localStorage.setItem("ow_seen_all", Date.now());
   fetch(B + "index.html").then(function(r){ return r.text(); }).then(function(h){
             document.open(); document.write(h); document.close();
     var s = document.createElement("style"); s.textContent = "#zipBody{width:100%;display:flex;justify-content:center}#bcan{aspect-ratio:.85}"; document.head.appendChild(s);
