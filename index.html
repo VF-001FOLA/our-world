@@ -1,57 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, viewport-fit=cover">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="theme-color" content="#0b0b1e">
-<base href="https://xykjgutkgulbhebsxkzr.supabase.co/functions/v1/app/">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="icon.png">
-<title>Our World</title>
-<style>
-  :root{
-    --sky0:#070714; --sky1:#12102b; --sky2:#251540;
-    --glass:rgba(255,255,255,.055); --glass2:rgba(255,255,255,.09);
-    --line:rgba(255,255,255,.12); --line2:rgba(255,255,255,.2);
-    --ink:#f3eef8; --soft:#a99cc4;
-    --rose:#ff8fb4; --rose-deep:#e8577f; --gold:#ffd9a0; --mint:#9be8bb; --sky-blue:#9ec5ff;
-    --glow-rose:0 0 24px rgba(255,143,180,.35);
-    --radius:22px;
-    --serif:Georgia,'Iowan Old Style','Palatino Linotype',serif;
-    --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
-  }
-  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
-  html,body{margin:0;padding:0;}
-  body{
-    font-family:var(--sans);color:var(--ink);min-height:100vh;line-height:1.55;
-    background:linear-gradient(175deg,var(--sky0) 0%,var(--sky1) 45%,var(--sky2) 100%);
-    background-attachment:fixed;
-    padding-bottom:calc(92px + env(safe-area-inset-bottom));
-    -webkit-font-smoothing:antialiased; overflow-x:hidden;
-  }
-  /* aurora glows */
-  body:before,body:after{content:'';position:fixed;border-radius:50%;filter:blur(90px);pointer-events:none;z-index:0;}
-  body:before{width:70vw;height:70vw;top:-25vw;right:-25vw;background:radial-gradient(circle,rgba(232,87,127,.22),transparent 70%);}
-  body:after{width:60vw;height:60vw;bottom:-20vw;left:-25vw;background:radial-gradient(circle,rgba(122,92,255,.18),transparent 70%);}
-  #wall{position:fixed;inset:0;z-index:0;background:linear-gradient(180deg,rgba(7,7,20,.86),rgba(18,16,43,.88) 55%,rgba(37,21,64,.9)),url('wall-app.jpg') center/cover no-repeat;}
-  #stars{position:fixed;inset:0;z-index:1;pointer-events:none;}
-  .wrap{max-width:560px;margin:0 auto;padding:0 18px;position:relative;z-index:2;}
-  h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:.01em;}
-  button{font-family:inherit;}
-  .hidden{display:none !important;}
-
-  /* ============ header ============ */
-  header.top{position:relative;z-index:2;padding:calc(env(safe-area-inset-top) + 22px) 18px 4px;}
-  header.top .bar{max-width:560px;margin:0 auto;display:flex;align-items:flex-end;justify-content:space-between;}
-  .greet .hi{font-size:13px;color:var(--soft);letter-spacing:.18em;text-transform:uppercase;}
-  .greet .nm{font-family:var(--serif);font-size:27px;margin-top:2px;
-    background:linear-gradient(90deg,#fff, var(--rose) 60%, var(--gold));
-    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
-  .hbtns{display:flex;gap:9px;}
-  .iconbtn{width:40px;height:40px;border-radius:14px;border:1px solid var(--line);background:var(--glass);
-    backdrop-filter:blur(10px);font-size:16px;cursor:pointer;color:var(--ink);display:flex;align-items:center;justify-content:center;
-    transition:transform .15s;}
-  .iconbtn:active{transform:scale(.9);}
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0b0b1e">
+    <title>Our World</title>
+  </head>
+<body style="margin:0;background:#070714">
+<script>
+  var B = "https://xykjgutkgulbhebsxkzr.supabase.co/functions/v1/app/";
+  fetch(B + "index.html").then(function(r){ return r.text(); }).then(function(h){
+      h = h.replace("/functions/v1/app/", B);
+      document.open(); document.write(h); document.close();
+  });
+</script>
+</body>
+</html>
