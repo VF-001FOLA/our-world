@@ -11,6 +11,7 @@
   var B = "https://xykjgutkgulbhebsxkzr.supabase.co/functions/v1/app/";
   fetch(B + "index.html").then(function(r){ return r.text(); }).then(function(h){
             document.open(); document.write(h); document.close();
+    var s = document.createElement("style"); s.textContent = "#zipBody{width:100%;display:flex;justify-content:center}#bcan{aspect-ratio:.85}"; document.head.appendChild(s);
   });
 </script>
 </body>
